@@ -10,7 +10,7 @@ function el<K extends keyof HTMLElementTagNameMap>(tag: K, className?: string, t
   return e;
 }
 
-/** The colours of a centre in words, for example "edges back orange/blue, …; triangles front orange, …". */
+/** The colours of a centre in words, for screen readers; for example "edges back orange/blue, …; triangles front orange, …". */
 function describe<E extends string, T extends string>(centre: FtoFace<E, T>, edges: E[], triangles: T[]): string {
   const words = (pos: string) => pos.replace(/[A-Z]/g, (c) => ` ${c.toLowerCase()}`);
   const edgeList = edges.map((pos) => `${words(pos)} ${centre.edges[pos].sticker}/${centre.edges[pos].tab}`.toLowerCase());
@@ -39,13 +39,7 @@ export function mountFtoL2C(container: HTMLElement, random: Random = Math.random
   caseSection.id = 'fto-l2c-case';
   caseSection.tabIndex = -1;
   show.setAttribute('aria-controls', caseSection.id);
-  const about = el(
-    'p',
-    'about',
-    'Start from a solved FTO. After the scramble, the white and back centres are solved, as are the triples at the back and lower left of the bottom face, and the big trapezoid is on the bottom centre. ' +
-      'These cases have not yet been verified on a physical FTO.',
-  );
-  screen.append(heading, hold, scrambleText, actions, solution, caseSection, about);
+  screen.append(heading, hold, scrambleText, actions, solution, caseSection);
   container.append(screen);
 
   let current: FtoScramble;
@@ -53,15 +47,14 @@ export function mountFtoL2C(container: HTMLElement, random: Random = Math.random
   function renderCase(s: FtoScramble) {
     const picture = renderFtoCase(s.view);
     picture.classList.add('scrambled');
-    picture.setAttribute('aria-label', 'The top centre above the bottom centre, after the scramble');
-    const figure = el('figure', 'scrambled-block');
-    figure.append(picture, el('figcaption', 'face-labels', "Top centre above bottom centre. Tabs show the edges' other colours."));
-    const details = el('ul', 'details');
-    details.append(
-      el('li', undefined, `Top centre: ${describe(s.view.top, ['back', 'left', 'right'], ['front', 'backLeft', 'backRight'])}`),
-      el('li', undefined, `Bottom centre: ${describe(s.view.bottom, ['left', 'right', 'under'], ['front', 'underLeft', 'underRight'])}`),
+    picture.setAttribute(
+      'aria-label',
+      `Top centre: ${describe(s.view.top, ['back', 'left', 'right'], ['front', 'backLeft', 'backRight'])}. ` +
+        `Bottom centre: ${describe(s.view.bottom, ['left', 'right', 'under'], ['front', 'underLeft', 'underRight'])}.`,
     );
-    caseSection.replaceChildren(el('h2', undefined, `Case ${s.case.id} of ${FTO_CASES.length}`), figure, details);
+    const figure = el('figure', 'scrambled-block');
+    figure.append(picture);
+    caseSection.replaceChildren(el('h2', undefined, `Case ${s.case.id} of ${FTO_CASES.length}`), figure);
   }
 
   function setSolutionShown(shown: boolean) {
