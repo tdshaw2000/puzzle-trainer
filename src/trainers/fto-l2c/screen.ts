@@ -42,7 +42,7 @@ export function mountFtoL2C(container: HTMLElement, random: Random = Math.random
   const about = el(
     'p',
     'about',
-    'After the scramble, the white and back centres are solved, as are the triples at the back and lower left of the bottom face, and the big trapezoid is on the bottom centre. ' +
+    'Start from a solved FTO. After the scramble, the white and back centres are solved, as are the triples at the back and lower left of the bottom face, and the big trapezoid is on the bottom centre. ' +
       'These cases have not yet been verified on a physical FTO.',
   );
   screen.append(heading, hold, scrambleText, actions, solution, caseSection, about);
@@ -80,10 +80,7 @@ export function mountFtoL2C(container: HTMLElement, random: Random = Math.random
   function newScramble() {
     const focusWasInCase = caseSection.contains(document.activeElement);
     current = generateFtoScramble(random);
-    const { top, bottom, back } = current.hold;
-    hold.textContent =
-      `Start from a solved FTO with the white centre in your left palm. ` +
-      `${top} on top, ${bottom.toLowerCase()} at the bottom, ${back.toLowerCase()} at the back.`;
+    hold.textContent = `Top: ${current.top}`;
     scrambleText.textContent = current.text;
     setShown(false);
     caseSection.replaceChildren();

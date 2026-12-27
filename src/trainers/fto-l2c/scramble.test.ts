@@ -1,5 +1,5 @@
 import { seeded } from '../../lib/random';
-import { FTO_CASES, FTO_HOLDS } from './cases';
+import { FTO_CASES, FTO_TOP_COLOURS } from './cases';
 import { generateFtoScramble } from './scramble';
 
 /** Yields the given values in turn. */
@@ -10,7 +10,7 @@ describe('generateFtoScramble', () => {
     const s = generateFtoScramble(fixed(6.5 / 39, 0));
     expect(s.case.id).toBe(7);
     expect(s.text).toBe("R U R' U R U R'");
-    expect(s.hold).toEqual({ top: 'Orange', bottom: 'Grey', back: 'Green' });
+    expect(s.top).toBe('Orange');
     expect(s.view).toBe(FTO_CASES[6].views.Orange);
   });
 
@@ -21,11 +21,11 @@ describe('generateFtoScramble', () => {
     for (let i = 0; i < runs; i++) {
       const s = generateFtoScramble(random);
       expect(s.text).toBe(s.case.setup);
-      expect(s.view).toBe(s.case.views[s.hold.top]);
-      const key = `${s.case.id} ${s.hold.top}`;
+      expect(s.view).toBe(s.case.views[s.top]);
+      const key = `${s.case.id} ${s.top}`;
       counts.set(key, (counts.get(key) ?? 0) + 1);
     }
-    expect(counts.size).toBe(FTO_CASES.length * FTO_HOLDS.length);
+    expect(counts.size).toBe(FTO_CASES.length * FTO_TOP_COLOURS.length);
     expect(Math.min(...counts.values())).toBeGreaterThan(130);
     expect(Math.max(...counts.values())).toBeLessThan(270);
   });
