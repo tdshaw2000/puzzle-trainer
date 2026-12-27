@@ -6,6 +6,7 @@ import { mountPairing6 } from '../trainers/pairing-6x6/screen';
 import { mountPairing5 } from '../trainers/pairing-5x5/screen';
 import { mountPairing4 } from '../trainers/pairing-4x4/screen';
 import { mountL2C6 } from '../trainers/l2c6/screen';
+import { mountFtoL2C } from '../trainers/fto-l2c/screen';
 
 export interface Trainer {
   id: string;
@@ -46,5 +47,10 @@ export const PUZZLES: Puzzle[] = [
       { id: 'l2c', name: 'Last Two Centres', mount: (c) => mountL2C6(c) },
       { id: 'pairing', name: 'Edge Pairing - Hoya', mount: (c) => mountPairing6(c) },
     ],
+  },
+  {
+    id: 'fto',
+    name: 'FTO',
+    trainers: [{ id: 'l2c', name: 'Last Two Centres', mount: (c) => mountFtoL2C(c) }],
   },
 ];

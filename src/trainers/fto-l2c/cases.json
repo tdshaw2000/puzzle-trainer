@@ -1,0 +1,5701 @@
+{
+ "puzzle": "FTO",
+ "method": "Bencisco",
+ "step": "L2C, big trapezoid placed",
+ "cases": [
+  {
+   "id": 1,
+   "setup": "R U R'",
+   "solution": "R U' R'",
+   "pdfTopColour": "Orange",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Grey",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Grey",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Orange",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Orange",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Green",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Green",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 2,
+   "setup": "R U' R'",
+   "solution": "R U R'",
+   "pdfTopColour": "Green",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Grey",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Orange",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Green",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 3,
+   "setup": "U R U R'",
+   "solution": "R U' R' U'",
+   "pdfTopColour": "Grey",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Grey",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Grey",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Orange",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Orange",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Green",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Green",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 4,
+   "setup": "U R U' R'",
+   "solution": "R U R' U'",
+   "pdfTopColour": "Orange",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Grey",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Orange",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Green",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 5,
+   "setup": "U' R U R'",
+   "solution": "R U' R' U",
+   "pdfTopColour": "Green",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Grey",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Grey",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Orange",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Orange",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Green",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Green",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 6,
+   "setup": "U' R U' R'",
+   "solution": "R U R' U",
+   "pdfTopColour": "Grey",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Grey",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Orange",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Green",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 7,
+   "setup": "R U R' U R U R'",
+   "solution": "R U' R' U' R U' R'",
+   "pdfTopColour": "Orange",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Grey",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Orange",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Green",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 8,
+   "setup": "R U R' U R U' R'",
+   "solution": "R U R' U' R U' R'",
+   "pdfTopColour": "Green",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Orange",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Green",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Grey",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 9,
+   "setup": "R U R' U' R U R'",
+   "solution": "R U' R' U R U' R'",
+   "pdfTopColour": "Grey",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Grey",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Orange",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Green",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 10,
+   "setup": "R U R' U' R U' R'",
+   "solution": "R U R' U R U' R'",
+   "pdfTopColour": "Orange",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Orange",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Green",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Grey",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 11,
+   "setup": "R U' R' U R U R'",
+   "solution": "R U' R' U' R U R'",
+   "pdfTopColour": "Green",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Orange",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Grey",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Green",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Orange",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Grey",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Green",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 12,
+   "setup": "R U' R' U R U' R'",
+   "solution": "R U R' U' R U R'",
+   "pdfTopColour": "Grey",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Grey",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Orange",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Green",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 13,
+   "setup": "R U' R' U' R U R'",
+   "solution": "R U' R' U R U R'",
+   "pdfTopColour": "Orange",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Orange",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Grey",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Green",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Orange",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Grey",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Green",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 14,
+   "setup": "U R U R' U R U R'",
+   "solution": "R U' R' U' R U' R' U'",
+   "pdfTopColour": "Green",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Grey",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Orange",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Green",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 15,
+   "setup": "U R U R' U R U' R'",
+   "solution": "R U R' U' R U' R' U'",
+   "pdfTopColour": "Grey",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Orange",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Green",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Grey",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 16,
+   "setup": "U R U R' U' R U R'",
+   "solution": "R U' R' U R U' R' U'",
+   "pdfTopColour": "Orange",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Grey",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Orange",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Green",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 17,
+   "setup": "U R U R' U' R U' R'",
+   "solution": "R U R' U R U' R' U'",
+   "pdfTopColour": "Green",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Orange",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Green",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Grey",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 18,
+   "setup": "U R U' R' U R U R'",
+   "solution": "R U' R' U' R U R' U'",
+   "pdfTopColour": "Grey",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Orange",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Grey",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Green",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Orange",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Grey",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Green",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 19,
+   "setup": "U R U' R' U R U' R'",
+   "solution": "R U R' U' R U R' U'",
+   "pdfTopColour": "Orange",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Grey",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Orange",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Green",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 20,
+   "setup": "U R U' R' U' R U R'",
+   "solution": "R U' R' U R U R' U'",
+   "pdfTopColour": "Green",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Orange",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Grey",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Green",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Orange",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Grey",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Green",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 21,
+   "setup": "U' R U R' U R U R'",
+   "solution": "R U' R' U' R U' R' U",
+   "pdfTopColour": "Grey",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Grey",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Orange",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Green",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 22,
+   "setup": "U' R U R' U R U' R'",
+   "solution": "R U R' U' R U' R' U",
+   "pdfTopColour": "Orange",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Orange",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Green",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Grey",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 23,
+   "setup": "U' R U R' U' R U R'",
+   "solution": "R U' R' U R U' R' U",
+   "pdfTopColour": "Green",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Grey",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Orange",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Green",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 24,
+   "setup": "U' R U R' U' R U' R'",
+   "solution": "R U R' U R U' R' U",
+   "pdfTopColour": "Grey",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Orange",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Green",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Grey",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 25,
+   "setup": "U' R U' R' U R U R'",
+   "solution": "R U' R' U' R U R' U",
+   "pdfTopColour": "Orange",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Orange",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Grey",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Green",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Orange",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Grey",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Green",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 26,
+   "setup": "U' R U' R' U R U' R'",
+   "solution": "R U R' U' R U R' U",
+   "pdfTopColour": "Green",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Grey",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Orange",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Green",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 27,
+   "setup": "U' R U' R' U' R U R'",
+   "solution": "R U' R' U R U R' U",
+   "pdfTopColour": "Grey",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Orange",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Grey",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Green",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Orange",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Grey",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Green",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 28,
+   "setup": "R U R' U R U' R' U R U R'",
+   "solution": "R U' R' U' R U R' U' R U' R'",
+   "pdfTopColour": "Orange",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Orange",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Grey",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Green",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Orange",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Grey",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Green",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 29,
+   "setup": "R U R' U R U' R' U R U' R'",
+   "solution": "R U R' U' R U R' U' R U' R'",
+   "pdfTopColour": "Green",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Grey",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Orange",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Green",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 30,
+   "setup": "R U R' U R U' R' U' R U R'",
+   "solution": "R U' R' U R U R' U' R U' R'",
+   "pdfTopColour": "Grey",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Orange",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Grey",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Green",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Orange",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Grey",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Green",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 31,
+   "setup": "R U R' U' R U R' U R U' R'",
+   "solution": "R U R' U' R U' R' U R U' R'",
+   "pdfTopColour": "Orange",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Orange",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Grey",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Green",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Orange",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Grey",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Green",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 32,
+   "setup": "R U R' U' R U' R' U R U R'",
+   "solution": "R U' R' U' R U R' U R U' R'",
+   "pdfTopColour": "Green",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Orange",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Grey",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Green",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Orange",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Grey",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Green",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 33,
+   "setup": "R U' R' U R U R' U R U' R'",
+   "solution": "R U R' U' R U' R' U' R U R'",
+   "pdfTopColour": "Grey",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Orange",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Green",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Grey",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 34,
+   "setup": "R U' R' U R U R' U' R U R'",
+   "solution": "R U' R' U R U' R' U' R U R'",
+   "pdfTopColour": "Orange",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Grey",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Orange",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Green",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 35,
+   "setup": "R U' R' U' R U R' U R U' R'",
+   "solution": "R U R' U' R U' R' U R U R'",
+   "pdfTopColour": "Green",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Orange",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Grey",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Green",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Orange",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Grey",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Green",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 36,
+   "setup": "R U' R' U' R U R' U' R U R'",
+   "solution": "R U' R' U R U' R' U R U R'",
+   "pdfTopColour": "Grey",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Grey",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Orange",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Green",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 37,
+   "setup": "R' U R' U R' U' R' U R' U R",
+   "solution": "R' U' R U' R U R U' R U' R",
+   "pdfTopColour": "Orange",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Grey",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Grey",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Orange",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Orange",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Green",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Green",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 38,
+   "setup": "R' U' R' U' R' U R' U' R' U' R",
+   "solution": "R' U R U R U' R U R U R",
+   "pdfTopColour": "Green",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Grey",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Orange",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Green",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": 39,
+   "setup": "U R U R' U R U' R' U R U' R'",
+   "solution": "R U R' U' R U R' U' R U' R' U'",
+   "pdfTopColour": "Grey",
+   "views": {
+    "Orange": {
+     "bottomColour": "Grey",
+     "backColour": "Green",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       },
+       "back": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "backLeft": "Grey",
+       "backRight": "Orange"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       },
+       "under": {
+        "sticker": "Grey",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "underRight": "Orange",
+       "underLeft": "Grey"
+      }
+     }
+    },
+    "Green": {
+     "bottomColour": "Orange",
+     "backColour": "Grey",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Orange",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Green",
+        "tab": "Purple"
+       },
+       "back": {
+        "sticker": "Green",
+        "tab": "Red"
+       }
+      },
+      "triangles": {
+       "front": "Orange",
+       "backLeft": "Orange",
+       "backRight": "Green"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Orange",
+        "tab": "Purple"
+       },
+       "under": {
+        "sticker": "Orange",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "underRight": "Green",
+       "underLeft": "Orange"
+      }
+     }
+    },
+    "Grey": {
+     "bottomColour": "Green",
+     "backColour": "Orange",
+     "top": {
+      "edges": {
+       "left": {
+        "sticker": "Green",
+        "tab": "Yellow"
+       },
+       "right": {
+        "sticker": "Grey",
+        "tab": "Red"
+       },
+       "back": {
+        "sticker": "Grey",
+        "tab": "Blue"
+       }
+      },
+      "triangles": {
+       "front": "Green",
+       "backLeft": "Green",
+       "backRight": "Grey"
+      }
+     },
+     "bottom": {
+      "edges": {
+       "right": {
+        "sticker": "Grey",
+        "tab": "Yellow"
+       },
+       "left": {
+        "sticker": "Green",
+        "tab": "Red"
+       },
+       "under": {
+        "sticker": "Green",
+        "tab": "Purple"
+       }
+      },
+      "triangles": {
+       "front": "Grey",
+       "underRight": "Grey",
+       "underLeft": "Green"
+      }
+     }
+    }
+   }
+  }
+ ]
+}
