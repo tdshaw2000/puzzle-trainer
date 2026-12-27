@@ -61,6 +61,11 @@ describe('FTO L2C trainer screen', () => {
     expect(s.text('.hold')).toContain('white centre in your left palm');
   });
 
+  it('announces both the hold and the scramble, since both change', () => {
+    const s = mount();
+    for (const c of ['.hold', '.scramble']) expect(s.root.querySelector(c)!.getAttribute('aria-live')).toBe('polite');
+  });
+
   it('shows the case number, picture and colour names, and hides them again', () => {
     const s = mount(always(1));
     s.show.click();

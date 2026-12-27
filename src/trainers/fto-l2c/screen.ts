@@ -24,6 +24,7 @@ export function mountFtoL2C(container: HTMLElement, random: Random = Math.random
   const screen = el('section', 'l2c fto-l2c');
   const heading = el('h1', undefined, 'Last Two Centres');
   const hold = el('p', 'hold');
+  hold.setAttribute('aria-live', 'polite');
   const scrambleText = el('p', 'scramble');
   scrambleText.setAttribute('aria-live', 'polite');
   const show = el('button', 'show', 'Show case');
