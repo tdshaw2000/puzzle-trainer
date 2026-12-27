@@ -1,0 +1,9 @@
+# Design
+
+- **Data:** copy `fto_l2c_cases.json` into `src/trainers/fto-l2c/cases.json` unchanged; a typed loader exposes `{ id, setup, solution, views }`. A test pins the 39 ids, that every `solution` is the exact inverse of its `setup`, and that every view of every case has 3 top and 3 bottom edges and triangles.
+- **Scramble:** `generateFtoScramble(random)` picks case index uniformly in 0..38 and top colour uniformly from Orange/Green/Grey; returns `{ caseNumber, text: setup, topColour, bottomColour, backColour, view, solution }`. Uses the shared `Random` type; seeded tests.
+- **Picture:** `renderFtoCase(view)` returns an SVG: two hexagons stacked, each with 3 edge stickers (sticker colour, small tab outside in the tab colour) and 3 triangle stickers at the named positions (top: edges back/left/right, triangles front/backLeft/backRight; bottom: edges left/right/under, triangles front/underLeft/underRight). Elements carry `data-pos` and `data-kind` for tests. Colours from an FTO palette (Orange, Grey, Green, White, Purple, Blue, Yellow, Red) in a new `ftoColours` module; names shown as text too so colour is not the only cue.
+- **Screen:** its own `mountFtoL2C` (the existing L2C screen is tied to NxN cube models, grids and a y-hint, none of which apply). It reuses the shared button, toggle, space-bar and focus handling pattern from the L2C screen, copied or lifted into a small shared helper only if that stays a pure refactor with existing tests green.
+- **Registry:** a new puzzle `{ id: 'fto', name: 'FTO', trainers: [{ id: 'l2c', name: 'Last Two Centres' }] }` appended last.
+- **Skins:** reuse existing CSS variables; SVG sticker fills are the real colours and stay unthemed, like the existing pictures.
+- **Mobile:** two hexagons stacked, width capped (~220px), fits 375px.

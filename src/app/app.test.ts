@@ -10,8 +10,8 @@ function show(hash: string) {
 describe('trainer navigation', () => {
   it('home page lists puzzles with their trainers', () => {
     const root = show('');
-    expect(PUZZLES.map((p) => p.name)).toEqual(['4x4', '5x5', '6x6']);
-    expect([...root.querySelectorAll('section.puzzle h2')].map((h) => h.textContent)).toEqual(['4x4', '5x5', '6x6']);
+    expect(PUZZLES.map((p) => p.name)).toEqual(['4x4', '5x5', '6x6', 'FTO']);
+    expect([...root.querySelectorAll('section.puzzle h2')].map((h) => h.textContent)).toEqual(['4x4', '5x5', '6x6', 'FTO']);
     const six = [...root.querySelectorAll('[data-puzzle="6x6"] a')];
     expect(six.map((a) => [a.textContent, a.getAttribute('href')])).toEqual([['Last Two Centres', '#/6x6/l2c'], ['Edge Pairing - Hoya', '#/6x6/pairing']]);
     const four = [...root.querySelectorAll('[data-puzzle="4x4"] a')];
@@ -21,6 +21,15 @@ describe('trainer navigation', () => {
     const links = [...group.querySelectorAll('a')];
     expect(links.map((a) => a.textContent)).toEqual(['Last Two Centres', 'Edge Pairing - Hoya', 'Last Three Edges', 'Last Two Edges']);
     expect(links.map((a) => a.getAttribute('href'))).toEqual(['#/5x5/l2c', '#/5x5/pairing', '#/5x5/l3e', '#/5x5/l2e']);
+  });
+
+  it('lists FTO Last Two Centres and opens it from its address, with its breadcrumb and title', () => {
+    const links = [...show('').querySelectorAll('[data-puzzle="fto"] a')];
+    expect(links.map((a) => [a.textContent, a.getAttribute('href')])).toEqual([['Last Two Centres', '#/fto/l2c']]);
+    const root = show('#/fto/l2c');
+    expect(root.querySelector('[data-trainer="l2c"] .fto-l2c .scramble')).not.toBeNull();
+    expect(root.querySelector('nav.breadcrumb')!.textContent!.replace(/\s+/g, ' ').trim()).toBe('FTO › Last Two Centres');
+    expect(document.title).toBe('FTO Last Two Centres · Puzzle Trainer');
   });
 
   it('opens Last Two Edges from its address, with its breadcrumb and title', () => {
@@ -113,7 +122,7 @@ describe('trainer navigation', () => {
       return links[0];
     };
 
-    it.each(['', '#/', '#/5x5/l2c', '#/5x5/l2e', '#/5x5/l3e', '#/4x4/l2e', '#/4x4/pairing', '#/5x5/pairing', '#/6x6/pairing', '#/whatever'])('%s shows "Puzzle Trainer" first, linking home', (hash) => {
+    it.each(['', '#/', '#/5x5/l2c', '#/5x5/l2e', '#/5x5/l3e', '#/4x4/l2e', '#/4x4/pairing', '#/5x5/pairing', '#/6x6/pairing', '#/fto/l2c', '#/whatever'])('%s shows "Puzzle Trainer" first, linking home', (hash) => {
       const root = show(hash);
       const a = title(root);
       expect(a.textContent).toBe('Puzzle Trainer');
