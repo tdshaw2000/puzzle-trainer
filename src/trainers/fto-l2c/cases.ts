@@ -29,7 +29,7 @@ export interface FtoCase {
 
 /**
  * The 39 last-two-centres cases of the Bencisco method once the big trapezoid is placed, exactly as supplied.
- * They were found by a computer search and are not yet verified on a physical puzzle.
+ * They were found by a computer search.
  */
 // JSON imports type every colour as a plain string; the tests check the values.
 export const FTO_CASES = data.cases as readonly FtoCase[];
