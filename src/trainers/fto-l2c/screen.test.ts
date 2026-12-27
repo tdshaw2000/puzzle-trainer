@@ -39,16 +39,14 @@ afterEach(() => {
 });
 
 describe('FTO L2C trainer screen', () => {
-  it('opens with a scramble, the hold and the notes, and the case and solution hidden', () => {
+  it('opens with a scramble, the hold, and the case and solution hidden', () => {
     const s = mount(always(7));
     expect(s.text('.scramble')).toBe("R U R' U R U R'");
     expect(s.caseSection.hidden).toBe(true);
     expect(s.solution.hidden).toBe(true);
     expect(s.show.textContent).toBe('Show case');
     expect(s.showSolution.textContent).toBe('Show solution');
-    expect(s.text('.about')).toMatch(/not yet been verified on a physical FTO/);
-    expect(s.text('.about')).toMatch(/Start from a solved FTO/);
-    expect(s.text('.about')).toMatch(/big trapezoid/);
+    expect([...s.root.querySelector('.fto-l2c')!.children].map((e) => e.className)).toEqual(['', 'hold', 'scramble', 'actions', 'solution', 'case']);
   });
 
   it.each([
@@ -64,23 +62,21 @@ describe('FTO L2C trainer screen', () => {
     for (const c of ['.hold', '.scramble']) expect(s.root.querySelector(c)!.getAttribute('aria-live')).toBe('polite');
   });
 
-  it('shows the case number, picture and colour names, and hides them again', () => {
+  it('shows just the case number and picture, and hides them again', () => {
     const s = mount(always(1));
     s.show.click();
     expect(s.caseSection.hidden).toBe(false);
     expect(s.show.textContent).toBe('Hide case');
     expect(s.show.getAttribute('aria-expanded')).toBe('true');
-    expect(s.text('.case h2')).toBe('Case 1 of 39');
+    expect(s.caseSection.textContent).toBe('Case 1 of 39');
     const fill = (selector: string) => s.root.querySelector(`.case svg ${selector}`)!.getAttribute('fill');
     expect(fill('[data-face="top"][data-kind="edge"][data-pos="left"]')).toBe(FTO_COLOUR.Grey);
     expect(fill('[data-face="top"][data-kind="tab"][data-pos="left"]')).toBe(FTO_COLOUR.Yellow);
     expect(fill('[data-face="bottom"][data-kind="tab"][data-pos="under"]')).toBe(FTO_COLOUR.Red);
-    const [top, bottom] = [...s.root.querySelectorAll('.case .details li')].map((li) => li.textContent);
-    expect(top).toBe(
-      'Top centre: edges back orange/blue, left grey/yellow, right orange/yellow; triangles front orange, back left grey, back right orange',
-    );
-    expect(bottom).toBe(
-      'Bottom centre: edges left grey/blue, right orange/purple, under grey/red; triangles front orange, under left grey, under right grey',
+    // The colours are in words for screen readers only.
+    expect(s.root.querySelector('.case svg')!.getAttribute('aria-label')).toBe(
+      'Top centre: edges back orange/blue, left grey/yellow, right orange/yellow; triangles front orange, back left grey, back right orange. ' +
+        'Bottom centre: edges left grey/blue, right orange/purple, under grey/red; triangles front orange, under left grey, under right grey.',
     );
     const shown = s.caseSection.innerHTML;
     s.show.click();

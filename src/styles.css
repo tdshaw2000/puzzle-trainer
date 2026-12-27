@@ -110,7 +110,6 @@
   .case svg.reference { width: 90px; }
   .l2c-6x6 .case svg.reference { width: 110px; }
   .fto-l2c .case svg.scrambled { max-width: 220px; }
-  .fto-l2c .about { color: var(--muted); font-size: 0.9rem; margin: 16px 0 0; }
   .l2e .case svg.scrambled { max-width: 220px; }
   .l2e .case svg.reference { width: 150px; }
   .l2e-4x4 .case svg.scrambled { max-width: 280px; }
