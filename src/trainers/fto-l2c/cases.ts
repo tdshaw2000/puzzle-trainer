@@ -1,7 +1,7 @@
 import type { FtoColour } from './colours';
 import data from './cases.json';
 
-/** The colours of the three centres that take turns on top; white stays in the left palm. */
+/** The colours of the three centres that take turns on top; white stays to the left. */
 export type FtoTopColour = 'Orange' | 'Green' | 'Grey';
 
 export interface FtoFace<Edge extends string = string, Triangle extends string = string> {
@@ -34,15 +34,5 @@ export interface FtoCase {
 // JSON imports type every colour as a plain string; the tests check the values.
 export const FTO_CASES = data.cases as readonly FtoCase[];
 
-export interface FtoHold {
-  top: FtoTopColour;
-  bottom: FtoTopColour;
-  back: FtoTopColour;
-}
-
-/** The three ways to hold the puzzle with the white centre in the left palm. */
-export const FTO_HOLDS: readonly FtoHold[] = [
-  { top: 'Orange', bottom: 'Grey', back: 'Green' },
-  { top: 'Green', bottom: 'Orange', back: 'Grey' },
-  { top: 'Grey', bottom: 'Green', back: 'Orange' },
-];
+/** The colours that can be on top, holding the puzzle with white to the left. Each fixes the rest of the hold. */
+export const FTO_TOP_COLOURS: readonly FtoTopColour[] = ['Orange', 'Green', 'Grey'];

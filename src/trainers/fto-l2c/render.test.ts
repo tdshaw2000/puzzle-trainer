@@ -1,4 +1,4 @@
-import { FTO_CASES, FTO_HOLDS } from './cases';
+import { FTO_CASES, FTO_TOP_COLOURS } from './cases';
 import { FTO_COLOUR } from './colours';
 import { renderFtoCase } from './render';
 
@@ -15,7 +15,7 @@ function shape(svg: SVGSVGElement, face: string, kind: string, pos: string) {
 describe('renderFtoCase', () => {
   it('colours every sticker and tab as the data says, for every case and hold', () => {
     for (const c of FTO_CASES) {
-      for (const { top } of FTO_HOLDS) {
+      for (const top of FTO_TOP_COLOURS) {
         const svg = renderFtoCase(c.views[top]);
         expect(svg.querySelectorAll('polygon')).toHaveLength(18);
         for (const face of ['top', 'bottom'] as const) {

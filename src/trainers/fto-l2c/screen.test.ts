@@ -47,18 +47,16 @@ describe('FTO L2C trainer screen', () => {
     expect(s.show.textContent).toBe('Show case');
     expect(s.showSolution.textContent).toBe('Show solution');
     expect(s.text('.about')).toMatch(/not yet been verified on a physical FTO/);
+    expect(s.text('.about')).toMatch(/Start from a solved FTO/);
     expect(s.text('.about')).toMatch(/big trapezoid/);
   });
 
   it.each([
-    [0, 'Orange on top, grey at the bottom, green at the back'],
-    [1, 'Green on top, orange at the bottom, grey at the back'],
-    [2, 'Grey on top, green at the bottom, orange at the back'],
-  ])('states hold %i, starting from a solved FTO', (hold, colours) => {
-    const s = mount(always(1, hold));
-    expect(s.text('.hold')).toContain(colours);
-    expect(s.text('.hold')).toContain('solved FTO');
-    expect(s.text('.hold')).toContain('white centre in your left palm');
+    [0, 'Top: Orange'],
+    [1, 'Top: Green'],
+    [2, 'Top: Grey'],
+  ])('states only the top colour of hold %i', (hold, text) => {
+    expect(mount(always(1, hold)).text('.hold')).toBe(text);
   });
 
   it('announces both the hold and the scramble, since both change', () => {
@@ -114,7 +112,7 @@ describe('FTO L2C trainer screen', () => {
     if (how === 'Next') s.next.click();
     else press(document.body);
     expect(s.text('.scramble')).toBe(FTO_CASES[6].setup);
-    expect(s.text('.hold')).toContain('Green on top');
+    expect(s.text('.hold')).toBe('Top: Green');
     expect(s.caseSection.hidden).toBe(true);
     expect(s.solution.hidden).toBe(true);
     expect(s.show.textContent).toBe('Show case');

@@ -1,4 +1,4 @@
-import { FTO_CASES, FTO_HOLDS, type FtoFace } from './cases';
+import { FTO_CASES, FTO_TOP_COLOURS, type FtoFace } from './cases';
 import { FTO_COLOUR } from './colours';
 
 const invert = (alg: string) =>
@@ -17,19 +17,14 @@ describe('FTO L2C cases', () => {
     }
   });
 
-  it('list the three holds with their bottom and back colours', () => {
-    expect(FTO_HOLDS).toEqual([
-      { top: 'Orange', bottom: 'Grey', back: 'Green' },
-      { top: 'Green', bottom: 'Orange', back: 'Grey' },
-      { top: 'Grey', bottom: 'Green', back: 'Orange' },
-    ]);
-  });
-
   it('picture every position of both centres in every hold, in known colours', () => {
     const colours = Object.keys(FTO_COLOUR);
+    /** Bottom and back colours for each colour on top, with white to the left. */
+    const hold = { Orange: ['Grey', 'Green'], Green: ['Orange', 'Grey'], Grey: ['Green', 'Orange'] };
     for (const c of FTO_CASES) {
       expect(Object.keys(c.views).sort()).toEqual(['Green', 'Grey', 'Orange']);
-      for (const { top, bottom, back } of FTO_HOLDS) {
+      for (const top of FTO_TOP_COLOURS) {
+        const [bottom, back] = hold[top];
         const view = c.views[top];
         expect([view.bottomColour, view.backColour]).toEqual([bottom, back]);
         expect(Object.keys(view.top.edges).sort()).toEqual(['back', 'left', 'right']);
