@@ -112,6 +112,38 @@ const base = process.argv[2] || 'http://localhost:4173';
   }
 
   await browser.close();
+
+  // The screen is kept on in trainers only. The headless shell refuses every wake lock, so this
+  // part needs full Chromium. The page's own script records the locks, so no tap is involved.
+  const full = await chromium.launch({ channel: 'chromium' });
+  const awake = await full.newPage({ viewport: { width: 375, height: 800 } });
+  awake.on('pageerror', (e) => failures.push(`page error: ${e.message}`));
+  await awake.addInitScript(() => {
+    window.locks = [];
+    const request = navigator.wakeLock.request.bind(navigator.wakeLock);
+    navigator.wakeLock.request = async (type) => {
+      const tapped = navigator.userActivation.hasBeenActive;
+      const lock = await request(type);
+      window.locks.push({ lock, tapped });
+      return lock;
+    };
+  });
+  const expectLocks = async (where, taken, held) => {
+    await awake.waitForTimeout(300);
+    const got = await awake.evaluate(() => [window.locks.length, window.locks.filter((l) => !l.lock.released).length]);
+    if (got[0] !== taken || got[1] !== held) {
+      failures.push(`screen wake: ${where}: ${got[0]} locks taken and ${got[1]} held, expected ${taken} and ${held}`);
+    }
+  };
+  await awake.goto(`${base}/#/5x5/l2c`);
+  await expectLocks('opening a trainer', 1, 1);
+  if (await awake.evaluate(() => window.locks[0]?.tapped)) failures.push('screen wake: the first lock needed a tap');
+  await awake.click('a.site-title');
+  await expectLocks('going home', 1, 0);
+  await awake.click('text=Last Three Edges');
+  await expectLocks('opening another trainer', 2, 1);
+  await full.close();
+
   if (failures.length) {
     console.error(failures.join('\n'));
     process.exit(1);
