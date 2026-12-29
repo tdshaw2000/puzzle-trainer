@@ -28,7 +28,8 @@ export interface FtoCase {
 }
 
 /**
- * The 39 last-two-centres cases of the Bencisco method once the big trapezoid is placed, exactly as supplied.
+ * The 39 last-two-centres cases of the Bencisco method once the big trapezoid is placed, as supplied
+ * except for the algs of cases 37 and 38, which were replaced so that R and R' always alternate.
  * They were found by a computer search.
  */
 // JSON imports type every colour as a plain string; the tests check the values.

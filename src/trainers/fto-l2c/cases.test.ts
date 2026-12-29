@@ -5,7 +5,7 @@ const invert = (alg: string) =>
   alg.split(' ').reverse().map((m) => (m.endsWith("'") ? m[0] : `${m}'`)).join(' ');
 
 describe('FTO L2C cases', () => {
-  it('are the 39 supplied cases, numbered 1 to 39', () => {
+  it('are 39 different cases, numbered 1 to 39', () => {
     expect(FTO_CASES.map((c) => c.id)).toEqual(Array.from({ length: 39 }, (_, i) => i + 1));
     expect(new Set(FTO_CASES.map((c) => c.setup)).size).toBe(39);
   });
@@ -14,6 +14,16 @@ describe('FTO L2C cases', () => {
     for (const c of FTO_CASES) {
       expect(c.setup).toMatch(/^[RU]'?( [RU]'?)*$/);
       expect(c.solution).toBe(invert(c.setup));
+    }
+  });
+
+  it('never turn R the same way twice running, whatever U turns come between', () => {
+    for (const c of FTO_CASES) {
+      for (const alg of [c.setup, c.solution]) {
+        const turns = alg.split(' ').filter((m) => m.startsWith('R'));
+        const chained = turns.some((m, i) => m === turns[i - 1]);
+        expect(chained, `case ${c.id}: ${alg}`).toBe(false);
+      }
     }
   });
 
