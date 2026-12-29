@@ -15,6 +15,8 @@ Current trainers:
 
 The ⚙ menu in the top-right corner changes the skin: Minimal (the default), Dark, DOS, Mario, Monkey or VHS, the same set as the owner's other apps. The choice is remembered in the browser. Skins live in `public/themes/<skin>/theme.css` and are picked by `public/skin.js`; `src/styles.css` holds only layout.
 
+While a trainer is open the screen is kept from dimming or locking, using the browser's Screen Wake Lock feature (`src/app/wake.ts`). There is no time limit, and the home page times out as normal. The phone can refuse, for example on low battery; the trainer then works the same but the screen times out as usual.
+
 ## Development
 
 Requires Node 20+.
