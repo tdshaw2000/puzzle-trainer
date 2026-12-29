@@ -98,6 +98,16 @@ describe('screen wake', () => {
     expect(lock.released).toBe(false);
   });
 
+  it('keeps the pending lock after leaving and coming back before it arrives', async () => {
+    wake.setWanted(true);
+    wake.setWanted(false);
+    wake.setWanted(true);
+    const lock = api.requests[0].grant();
+    await settle();
+    expect(lock.released).toBe(false);
+    expect(api.request).toHaveBeenCalledTimes(1);
+  });
+
   it('asks again when the page comes back into view', async () => {
     wake.setWanted(true);
     const lock = api.requests[0].grant();
