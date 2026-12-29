@@ -5261,8 +5261,8 @@
   },
   {
    "id": 37,
-   "setup": "R' U R' U R' U' R' U R' U R",
-   "solution": "R' U' R U' R U R U' R U' R",
+   "setup": "U' R U R' U' R U' R' U R U' R'",
+   "solution": "R U R' U' R U R' U R U' R' U",
    "pdfTopColour": "Orange",
    "views": {
     "Orange": {
@@ -5407,8 +5407,8 @@
   },
   {
    "id": 38,
-   "setup": "R' U' R' U' R' U R' U' R' U' R",
-   "solution": "R' U R U R U' R U R U R",
+   "setup": "U R U' R' U R U R' U' R U R'",
+   "solution": "R U' R' U R U' R' U' R U R' U'",
    "pdfTopColour": "Green",
    "views": {
     "Orange": {
